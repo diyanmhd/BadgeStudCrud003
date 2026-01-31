@@ -1,0 +1,6 @@
+@BadgeStudCrud003_HostAddress = http://localhost:5258
+
+GET {{BadgeStudCrud003_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

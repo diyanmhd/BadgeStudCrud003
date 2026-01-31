@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BadgeStudCrud003", "BadgeStudCrud003\BadgeStudCrud003.csproj", "{B7F6731F-4C14-4E0B-8964-8606932B63CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B7F6731F-4C14-4E0B-8964-8606932B63CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7F6731F-4C14-4E0B-8964-8606932B63CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7F6731F-4C14-4E0B-8964-8606932B63CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7F6731F-4C14-4E0B-8964-8606932B63CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {692F9381-59B5-48BF-91B1-9B49852A4FFE}
+	EndGlobalSection
+EndGlobal
